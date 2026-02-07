@@ -1,0 +1,114 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Business Name</title>
+  <meta name="description" content="Professional business services you can trust.">
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #222;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 40px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.8rem;
+      margin-top: 60px;
+    }
+    p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+    .cta {
+      margin-top: 30px;
+    }
+    .cta a {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .card {
+      padding: 25px;
+      border: 1px solid #eee;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 80px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Your Business Name</h1>
+      <p>Professional services that help your business grow.</p>
+      <div class="cta">
+        <a href="mailto:youremail@domain.com">Contact Us</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>What We Do</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Service One</h3>
+          <p>Short description of your primary service offering.</p>
+        </div>
+        <div class="card">
+          <h3>Service Two</h3>
+          <p>Short description of another valuable service.</p>
+        </div>
+        <div class="card">
+          <h3>Service Three</h3>
+          <p>Optional third service or specialization.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Choose Us</h2>
+      <p>
+        Brief credibility statement: experience, reliability, results, or customer focus.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Your Business Name · All rights reserved
+    </footer>
+
+  </div>
+
+</body>
+</html>
